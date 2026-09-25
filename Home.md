@@ -48,16 +48,36 @@ model.predict(X[:5])
 | `torml.linear_model` | done (Phase 2) | `LinearRegression`, `LogisticRegression` |
 | `torml.model_selection` | done (Phase 2) | `train_test_split`, `KFold`, `cross_val_score` |
 | `torml.preprocessing` | done (Phase 2) | `StandardScaler`, `MinMaxScaler`, `LabelEncoder`, `OneHotEncoder` |
-| `torml.neighbors` | done (Phase 3) | `KNeighborsClassifier`, `KNeighborsRegressor` |
-| `torml.naive_bayes` | next | `GaussianNB` (planned) |
+| `torml.neighbors` | done | `KNeighborsClassifier`, `KNeighborsRegressor` |
+| `torml.naive_bayes` | done | `GaussianNB` |
+| `torml.cluster` | done | `KMeans`, `DBSCAN` |
+| `torml.tree` | done | `DecisionTreeClassifier`, `DecisionTreeRegressor` |
+| `torml.decomposition` | done | `PCA` |
+| `torml.ensemble` | done | `VotingClassifier/Regressor`, `BaggingClassifier/Regressor`, `RandomForestClassifier/Regressor` |
+| `torml.svm` | done | `LinearSVC`, `LinearSVR` |
+| `torml.pipelines` | done | `Pipeline`, `FeatureUnion`, `ColumnTransformer` |
+| `torml.manifold` | done | `MDS` |
+| `torml.gaussian_process` | done | `GaussianProcessRegressor` |
+| `torml.mixture` | done | `GaussianMixture` |
+| `torml.multiclass` | done | `OneVsRestClassifier` |
+| `torml.semi_supervised` | done | `LabelPropagation` |
+| `torml.covariance` | done | `EmpiricalCovariance` |
+| `torml.cross_decomposition` | done | `PLSRegression` |
+| `torml.feature_extraction` | done | `DictVectorizer` |
+| `torml.feature_selection` | done | `SelectKBest`, `f_classif` |
+| `torml.random_projection` | done | `GaussianRandomProjection` |
+| `torml.discriminant_analysis` | done | `LinearDiscriminantAnalysis` |
+| `torml.multivariate` | done | `MultiOutputRegressor`, `MultiOutputClassifier` |
+
+285 tests, CI + Tests green on `main`. Release [`v0.1.0`](../releases/tag/v0.1.0).
 
 ## Branches
 
-- `main` — integration (CI green).
+- `main` — integration (CI green, v0.1.0 released).
 - `Phase0` — repo scaffold milestone (frozen).
 - `Phase1` — `base` + `utils` milestone (frozen).
-- `Phase2` — first vertical slice milestone.
-- `Phase3` — active development.
+- `Phase2` — first vertical slice milestone (frozen).
+- `Phase3` — full backlog milestone (frozen at v0.1.0 content).
 
 Each phase builds on the previous one: `Phase0 ⊂ Phase1 ⊂ Phase2 ⊂ Phase3`.
 
