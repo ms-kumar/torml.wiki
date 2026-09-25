@@ -8,6 +8,7 @@ as its numerical backend, instead of NumPy/SciPy.
 - License: MIT
 - Release notes: [`RELEASES.md`](../blob/main/RELEASES.md)
 - Contributing: [`CONTRIBUTING.md`](../blob/main/CONTRIBUTING.md)
+- Security: [`SECURITY.md`](../blob/main/SECURITY.md) — report vulnerabilities privately
 
 ## Install
 
@@ -77,7 +78,9 @@ model.predict(X[:5])
 - `Phase0` — repo scaffold milestone (frozen).
 - `Phase1` — `base` + `utils` milestone (frozen).
 - `Phase2` — first vertical slice milestone (frozen).
-- `Phase3` — full backlog milestone (frozen at v0.1.0 content).
+- `Phase3` — full backlog milestone (merged to `main`).
+
+Each phase builds on the previous one: `Phase0 ⊂ Phase1 ⊂ Phase2 ⊂ Phase3`.
 
 Each phase builds on the previous one: `Phase0 ⊂ Phase1 ⊂ Phase2 ⊂ Phase3`.
 
